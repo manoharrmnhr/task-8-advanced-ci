@@ -1,0 +1,11 @@
+{
+  "name": "task-8-advanced-ci",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
+
